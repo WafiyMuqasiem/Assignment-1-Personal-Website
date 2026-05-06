@@ -1,0 +1,189 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    background-color: #ffffff;
+    background-image: url('background1.jpg'); 
+    background-size: cover;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 70px;
+    background: #4b2c01;
+}
+
+h1 {
+    color: #b4afaf;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #b4afaf;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #c49a6c;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 100px;
+}
+
+.hero-img {
+    width: 500px;
+}
+
+.hero-text h2 {
+    font-size: 50px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.hero-text span {
+    color: #e4a664;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    text-align: left;
+    padding: auto;
+    margin-right: 300px;
+}
+
+.btn {
+    background: #c49a6c;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #9b744d;
+}
+
+.page {
+    padding: 100px 80px;
+    text-align: center;
+    font-size: 20px;
+    
+}
+
+.h2 {
+    font-size: 42px;
+    color: #f8f8f8;
+
+}
+
+.p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.8;  
+}
+
+.page {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 100px;
+}
+
+
+
+
+
+.about-text h2 {
+    text-align: left;
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    text-align: left;
+    font-size: 18px;
+    margin-bottom: 30px;
+    padding: auto;
+    margin-right: 300px;
+}
+
+.about-img {
+    width: 500px;
+}
+
+
+
+
+
+
+.background {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 100px;
+}
+
+
+.background-text h2 {
+    text-align: left;
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.background-text p {
+    text-align: left;
+    font-size: 18px;
+    margin-bottom: 30px;
+    padding: auto;
+    margin-right: 300px;
+}
+
+.background-img {
+    width: 500px;
+}
+
+
+
+
+
+.contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 100px;
+}
+
+
+.contact-text h2 {
+    text-align: left;
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.contact-text p {
+    text-align: left;
+    font-size: 18px;
+    margin-bottom: 30px;
+    padding: auto;
+    margin-right: 300px;
+}
+
+.contact-img {
+    width: 500px;
+}
